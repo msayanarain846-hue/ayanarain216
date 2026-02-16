@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayanarain</title>
+</head>
+
+<body>
+    <script>
+        //Question1 
+        let student = {
+            name: "Ayan",
+            age: 16,
+            city: "shikarpur"
+        };
+        document.write(student.name + "<br>");
+        document.write(student["city"] + "<br>" + "<hr>");
+        //Question2  
+        let employees = [
+            {
+                name: "tanveer",
+                department: "Bill",
+                salary: 50000
+            },
+            {
+                name: "Asif",
+                department: "IT",
+                salary: 70000
+            },
+            {
+                name: "kabir",
+                department: "seller",
+                salary: 90000
+            }
+        ];
+        document.write("2 employee name:", employees[1].name + "<br>");
+        document.write("3 employee salary:", employees[2].salary + "<br>" + "<hr>");
+
+        //question3
+        let product = {
+            title: " Mouse",
+            price: 250,
+            category: "electronics"
+        };
+        for (let key in product) {
+            console.log(key + ": " + product[key]);
+        }
+        document.write("question3 is in console" + "<br>" + "<hr>");
+
+        //question4
+        let user = {
+            name: "Atif",
+            email: "Atif1122@example.com",
+            skills: ["JavaScript", "HTML", "CSS",]
+        };
+        let firstSkill = user.skills[0];
+        let lastSkill = user.skills[user.skills.length - 1];
+
+        document.write("First Skill:", firstSkill + "<br>");
+        document.write("Last Skill:", lastSkill + "<br>" + "<hr>");
+
+        //Question5
+        
+let car = {
+  brand: "Toyota",
+  model: "mark X",
+  year: 2022,
+  color: "Black"
+};
+let keys = Object.keys(car);
+document.write("Car Keys:", keys + "<br>");
+document.write("Total Properties:", keys.length + "<br>" + "<hr>");
+
+
+    </script>
+</body>
+
+</html>
